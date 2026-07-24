@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bali-website-v19",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-07-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bali-website-db",
+      "database_id": "ba867f0a-e33c-4834-9bf8-43b98febb543",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "bali-photo-bucket"
+    }
+  ],
+  "vars": {
+    "TEAM_LEADER_PIN": "0987"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
